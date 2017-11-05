@@ -6,3 +6,4 @@ https://stackoverflow.com/questions/25642532/opencv-pointx-y-represent-column-ro
 * Histogram of a certain part. http://answers.opencv.org/question/3794/how-to-get-histogram-of-a-rectangular-area-roi-of-an-image/
 * Contour features. https://docs.opencv.org/3.1.0/dd/d49/tutorial_py_contour_features.html
 * Draw Contours. https://docs.opencv.org/3.0.0/d6/d6e/group__imgproc__draw.html#ga746c0625f1781f1ffc9056259103edbc
+* Valley detection. http://opencv-users.1802565.n2.nabble.com/Smooth-1D-Histogram-for-Valley-Detection-td5392159.html
