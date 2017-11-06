@@ -8,3 +8,4 @@ https://stackoverflow.com/questions/25642532/opencv-pointx-y-represent-column-ro
 * Draw Contours. https://docs.opencv.org/3.0.0/d6/d6e/group__imgproc__draw.html#ga746c0625f1781f1ffc9056259103edbc
 * Valley detection. http://opencv-users.1802565.n2.nabble.com/Smooth-1D-Histogram-for-Valley-Detection-td5392159.html
 * http://image.ntua.gr/iva/research/agm/
+* Countiong the number of peaks in hitogram. http://answers.opencv.org/question/54672/count-number-of-peaks-in-histogram/#54700
