@@ -1,1 +1,1 @@
-Welcome to the Image2Char wiki!
+Welcome to the Image2Lines wiki!
