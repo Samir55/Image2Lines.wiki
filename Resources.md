@@ -9,5 +9,5 @@ https://stackoverflow.com/questions/25642532/opencv-pointx-y-represent-column-ro
 * Valley detection. http://opencv-users.1802565.n2.nabble.com/Smooth-1D-Histogram-for-Valley-Detection-td5392159.html
 * http://image.ntua.gr/iva/research/agm/
 * Countiong the number of peaks in hitogram. http://answers.opencv.org/question/54672/count-number-of-peaks-in-histogram/#54700
-http://answers.opencv.org/question/56701/find-all-peaks-for-mat-in-opencv-c/
-*rectangles intersection/union in open cv. https://putuyuwono.wordpress.com/2015/06/26/intersection-and-union-two-rectangles-opencv/
+http://answers.opencv.org/question/56701/find-all-peaks-for-mat-in-opencv-c/   
+*intersection/union in opencv. https://putuyuwono.wordpress.com/2015/06/26/intersection-and-union-two-rectangles-opencv/
