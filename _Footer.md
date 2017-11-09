@@ -1,1 +1,0 @@
-* [intersection between 2 rectangles](https://putuyuwono.wordpress.com/2015/06/26/intersection-and-union-two-rectangles-opencv/)
