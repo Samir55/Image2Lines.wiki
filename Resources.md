@@ -16,6 +16,5 @@ http://answers.opencv.org/question/56701/find-all-peaks-for-mat-in-opencv-c/
 1. retrieved_rectangle.width; //same with height   
 2. retrieved_rectangle.tl().x; //top left point,same with y  
 3. retrieved_rectangle.br().x; //buttom right point,same with y
-
-
+* Operations on Arrays https://docs.opencv.org/3.1.0/d2/de8/group__core__array.html#gafafb2513349db3bcff51f54ee5592a19
 
